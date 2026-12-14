@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F4F6F9"/>
+  <ellipse cx="300" cy="525" rx="150" ry="18" fill="#0F172A" fill-opacity="0.12"/>
+  <path d="M210 105 L255 90 Q300 122 345 90 L390 105 L480 185 L435 245 L395 215 L395 490 L205 490 L205 215 L165 245 L120 185 Z" fill="#0F172A"/>
+  <path d="M255 90 Q300 122 345 90 L330 125 Q300 142 270 125 Z" fill="#1E293B" stroke="#06B6D4" stroke-width="3"/>
+  <path d="M205 230 L240 270 L240 490 L205 490 Z" fill="#06B6D4" fill-opacity="0.85"/>
+  <path d="M395 230 L360 270 L360 490 L395 490 Z" fill="#B8FF2C" fill-opacity="0.9"/>
+  <path d="M240 280 L360 215 L360 235 L240 300 Z" fill="#B8FF2C" fill-opacity="0.35"/>
+  <rect x="278" y="180" width="44" height="10" rx="5" fill="#B8FF2C"/>
+  <text x="300" y="455" text-anchor="middle" fill="#64748B" font-family="sans-serif" font-weight="700" font-size="13" letter-spacing="3">AERODRY PRO</text>
+</svg>

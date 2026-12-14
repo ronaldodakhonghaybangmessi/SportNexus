@@ -1,0 +1,12 @@
+{
+  "name": "sportnexus-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SportNexus - Hệ thống Thương mại Điện tử Thiết bị Cầu lông & Thể thao (Đồ án PTTKHT)",
+  "scripts": {
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "start": "node backend/src/server.js"
+  }
+}
